@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Underrock</title>
+  <defs>
+    <clipPath id="tile"><rect width="512" height="512" rx="112"/></clipPath>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect width="512" height="512" fill="#2a7f86"/>
+    <path d="M150 72H302L366 136V420H150Z" fill="#ffffff" stroke="#1d2433" stroke-width="20" stroke-linejoin="round"/>
+    <path d="M302 72V136H366" fill="#d6dce6" stroke="#1d2433" stroke-width="20" stroke-linejoin="round"/>
+    <path d="M196 148H268" stroke="#e8553a" stroke-width="28" stroke-linecap="round"/>
+    <path d="M196 208H322M196 262H300" stroke="#8a94a6" stroke-width="22" stroke-linecap="round"/>
+    <path d="M-8 540L40 400L160 336L300 324L420 360L490 430L530 540Z" fill="#1d2433"/>
+    <path d="M40 400L160 336L230 414Z" fill="#5a6681"/>
+    <path d="M160 336L300 324L230 414Z" fill="#45506a"/>
+    <path d="M300 324L420 360L350 424Z" fill="#45506a"/>
+    <path d="M300 324L350 424L230 414Z" fill="#323b51"/>
+    <path d="M420 360L490 430L350 424Z" fill="#323b51"/>
+    <path d="M40 400L230 414L-8 500Z" fill="#323b51"/>
+    <path d="M490 430L350 424L530 512Z" fill="#262e40"/>
+  </g>
+</svg>
