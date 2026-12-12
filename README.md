@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/christt105/underrock/actions/workflows/ci.yml"><img src="https://github.com/christt105/underrock/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <a href="https://github.com/christt105/underrock/releases"><img src="https://img.shields.io/github/v/release/christt105/underrock?include_prereleases&label=release" alt="Latest release"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/christt105/underrock" alt="MIT license"></a>
+  <a href="https://github.com/PRIETOsara/underrock/actions/workflows/ci.yml"><img src="https://github.com/PRIETOsara/underrock/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/PRIETOsara/underrock/releases"><img src="https://img.shields.io/github/v/release/PRIETOsara/underrock?include_prereleases&label=release" alt="Latest release"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/PRIETOsara/underrock" alt="MIT license"></a>
 </p>
 
 Underrock turns an Obsidian note into a PDF that looks like it was typeset, in the spirit of Overleaf: you write Markdown on one side and see the real pages, with their breaks, numbers and headers, on the other. The PDF is built with Obsidian's own renderer, so math, callouts, Mermaid diagrams and other plugins' output come out the way you see them in the app.
@@ -49,14 +49,14 @@ Underrock is not in the Community plugins directory yet. Once it is:
 ### With BRAT (beta versions)
 
 1. Install and enable the [BRAT](https://github.com/TfTHacker/obsidian42-brat) community plugin.
-2. In BRAT's settings, select **Add beta plugin** and enter `christt105/underrock`.
+2. In BRAT's settings, select **Add beta plugin** and enter `PRIETOsara/underrock`.
 3. Enable Underrock under **Settings → Community plugins**.
 
 BRAT keeps Underrock up to date with each release. The **Underrock: Show installed version** command tells you which build you have.
 
 ### Manually
 
-Download `main.js`, `manifest.json` and `styles.css` from the [latest release](https://github.com/christt105/underrock/releases), put them in `<your vault>/.obsidian/plugins/underrock/` and enable Underrock under **Settings → Community plugins**.
+Download `main.js`, `manifest.json` and `styles.css` from the [latest release](https://github.com/PRIETOsara/underrock/releases), put them in `<your vault>/.obsidian/plugins/underrock/` and enable Underrock under **Settings → Community plugins**.
 
 ## Usage
 
@@ -122,7 +122,7 @@ Underrock works offline. It makes no network requests and collects no telemetry.
 
 ## Contributing
 
-Bug reports and ideas are welcome in the [issues](https://github.com/christt105/underrock/issues). To build Underrock, run the tests or try a pull request with BRAT, see the [development guide](docs/development.md).
+Bug reports and ideas are welcome in the [issues](https://github.com/PRIETOsara/underrock/issues). To build Underrock, run the tests or try a pull request with BRAT, see the [development guide](docs/development.md).
 
 ## Credits
 

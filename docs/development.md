@@ -37,7 +37,7 @@ Layout tests (`*.layout.test.ts`) paginate documents with Paged.js in Chromium t
 
 ## Testing a pull request with BRAT
 
-Every pull request publishes a preview pre-release tagged `X.Y.Z-beta.<run>.pr<number>`, and a bot comment on the pull request shows the current tag. In BRAT, choose **Add beta plugin with frozen version**, enter `christt105/underrock` and that tag. Each push to the pull request replaces the preview, and closing the pull request deletes it.
+Every pull request publishes a preview pre-release tagged `X.Y.Z-beta.<run>.pr<number>`, and a bot comment on the pull request shows the current tag. In BRAT, choose **Add beta plugin with frozen version**, enter `PRIETOsara/underrock` and that tag. Each push to the pull request replaces the preview, and closing the pull request deletes it.
 
 ## Releasing
 
