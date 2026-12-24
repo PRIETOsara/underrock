@@ -12,7 +12,7 @@ It is in early development. *Open PDF preview* (command or ribbon icon) shows th
 
 ### Testing a pull request
 
-Every pull request publishes a preview pre-release tagged `X.Y.Z-beta.<run>.pr<number>`, and a bot comment on the pull request shows the current tag. In BRAT, choose *Add beta plugin with frozen version*, enter `christt105/underrock` and that tag. Each push to the pull request replaces the preview, and closing the pull request deletes it.
+Every push to a pull request publishes a numbered preview pre-release tagged `<latest stable>-pr<number>.<k>` (for example `0.1.0-pr28.0`, then `.1`, `.2`), and a bot comment on the pull request lists all its builds, newest first. In BRAT, choose *Add beta plugin with frozen version*, enter `christt105/underrock` and the tag you want. Previews rank below the stable release, so BRAT's *latest version* mode never picks them. Earlier builds are kept until the pull request is closed, which deletes them all.
 
 ## Per-note settings
 
