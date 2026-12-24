@@ -1,14 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <title>Underrock</title>
-  <path d="M136 44H304L376 116V404H136Z" fill="#ffffff" stroke="#1d2433" stroke-width="20" stroke-linejoin="round"/>
-  <path d="M304 44V116H376" fill="#d6dce6" stroke="#1d2433" stroke-width="20" stroke-linejoin="round"/>
-  <path d="M184 128H264" stroke="#e8553a" stroke-width="30" stroke-linecap="round"/>
-  <path d="M184 194H328M184 252H304" stroke="#8a94a6" stroke-width="24" stroke-linecap="round"/>
-  <path d="M40 468L80 356L176 302L304 292L412 324L464 394L476 468Z" fill="#262e40"/>
-  <path d="M80 356L176 302L238 376Z" fill="#5a6681"/>
-  <path d="M176 302L304 292L238 376Z" fill="#45506a"/>
-  <path d="M304 292L412 324L344 384Z" fill="#45506a"/>
-  <path d="M304 292L344 384L238 376Z" fill="#323b51"/>
-  <path d="M412 324L464 394L344 384Z" fill="#323b51"/>
-  <path d="M80 356L238 376L40 468Z" fill="#323b51"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><title>Underrock</title><g transform="translate(0 -8)"><path d="M36 462L74 388L176 334L330 330L432 376L478 462L430 482H84Z" fill="#54428a"/>
+<path d="M74 388L176 334L214 402Z" fill="#8f7bc4"/><path d="M176 334L330 330L214 402Z" fill="#6f5aa8"/>
+<path d="M330 330L346 410L214 402Z" fill="#54428a"/><path d="M330 330L432 376L346 410Z" fill="#6f5aa8"/>
+<path d="M74 388L214 402L150 482H84L36 462Z" fill="#54428a"/><path d="M214 402L346 410L300 482H150Z" fill="#3f306d"/>
+<path d="M432 376L478 462L430 482H300L346 410Z" fill="#3f306d"/><path transform="translate(0 -2)" d="M176 48V226A80 80 0 0 0 336 226V48" fill="none" stroke="#b79cf0" stroke-width="68"/></g></svg>
