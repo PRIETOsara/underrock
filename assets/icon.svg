@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><title>Underrock</title><defs><clipPath id="t"><rect width="512" height="512" rx="112"/></clipPath></defs><g clip-path="url(#t)"><rect width="512" height="512" fill="#b79cf0"/><g transform="translate(0 28)"><path d="M36 462L74 388L176 334L330 330L432 376L478 462L430 482H84Z" fill="#54428a"/>
+<path d="M74 388L176 334L214 402Z" fill="#8f7bc4"/><path d="M176 334L330 330L214 402Z" fill="#6f5aa8"/>
+<path d="M330 330L346 410L214 402Z" fill="#54428a"/><path d="M330 330L432 376L346 410Z" fill="#6f5aa8"/>
+<path d="M74 388L214 402L150 482H84L36 462Z" fill="#54428a"/><path d="M214 402L346 410L300 482H150Z" fill="#3f306d"/>
+<path d="M432 376L478 462L430 482H300L346 410Z" fill="#3f306d"/><path transform="translate(0 -2)" d="M176 48V226A80 80 0 0 0 336 226V48" fill="none" stroke="#ffffff" stroke-width="68"/></g></g></svg>
