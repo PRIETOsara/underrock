@@ -1,7 +1,7 @@
 {
 	"id": "underrock",
 	"name": "Underrock",
-	"version": "0.0.0",
+	"version": "0.1.0",
 	"minAppVersion": "1.13.0",
 	"description": "Export notes to well-typeset PDFs with a live paginated preview.",
 	"author": "christt105",

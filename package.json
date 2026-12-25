@@ -1,6 +1,6 @@
 {
 	"name": "underrock",
-	"version": "0.0.0",
+	"version": "0.1.0",
 	"description": "Export Obsidian notes to well-typeset PDFs with a live paginated preview.",
 	"main": "main.js",
 	"type": "module",
